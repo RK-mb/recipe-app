@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>料理提案アプリ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>献立提案アプリ</h1>
+
+        <label>
+            <select id="genre">
+                <option value="">指定なし</option>
+                <option value="和食">和食</option>
+                <option value="洋食">洋食</option>
+                <option value="中華">中華</option>
+                <option value="パスタ">パスタ</option>
+                <option value="タイ料理">タイ料理</option>
+                <option value="インド料理">インド料理</option>
+            </select>
+        </label>
+
+        <label>
+            材料(カンマ(、)区切り)
+            <input
+                type="text"
+                id="ingredients"
+                placeholder="例：鶏肉、卵、タマネギ"
+            />
+        </label>
+
+        <button id="search">探す</button>
+
+        <ul id="results"></ul>
+
+    </div>
+    
+    <script src="recipes.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
